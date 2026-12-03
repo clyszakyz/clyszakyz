@@ -1,13 +1,18 @@
-\<!-- SOFT MIDNIGHT — CALISTA'S GITHUB PROFILE -->
+<!-- SOFT MIDNIGHT — CALISTA'S GITHUB PROFILE -->
 
-\<p align="center">   \<img src="./assets/soft-midnight-banner.gif" width="100%" alt="Soft Midnight geometric banner" /> \</p>
+<p align="center">
+  <img src="./assets/soft-midnight-banner.gif" width="100%" alt="Soft Midnight geometric banner" />
+</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=B9A0D8&center=true&vCenter=true&width=435&lines=%3E+learning+React...;%3E+exploring+Linux...;%3E+building+something+new](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=14\&duration=3500\&pause=1000\&color=B9A0D8\&center=true\&vCenter=true\&width=435\&lines=%3E+learning+React...;%3E+exploring+Linux...;%3E+building+something+new)..." alt="Typing terminal" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=B9A0D8&center=true&vCenter=true&width=435&lines=%3E+learning+React...;%3E+exploring+Linux...;%3E+building+something+new..." alt="Typing terminal" />
+</p>
 
-\<p align="center">   \<em>Learning with curiosity. Building with purpose.\</em> \</p>
+<p align="center">
+  <em>Learning with curiosity. Building with purpose.</em>
+</p>
 
 ---
-
 ## About Me
 
 Hi, I'm **Calista** — an aspiring web developer and technology enthusiast.
