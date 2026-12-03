@@ -23,12 +23,32 @@ I'm interested in exploring how technology works, creating useful applications, 
 
 ## Currently Learning
 
-\<p>   \<img src="[https://img.shields.io/badge/React-17151F?style=flat-square&logo=react&logoColor=B9A0D8](https://img.shields.io/badge/React-17151F?style=flat-square\&logo=react\&logoColor=B9A0D8)" />   \<img src="[https://img.shields.io/badge/JavaScript-17151F?style=flat-square&logo=javascript&logoColor-E8C98A](https://img.shields.io/badge/JavaScript-17151F?style=flat-square\&logo=javascript\&logoColor-E8C98A)" />   \<img src="[https://img.shields.io/badge/Docker-17151F?style=flat-square&logo=docker&logoColor=A9C8E8](https://img.shields.io/badge/Docker-17151F?style=flat-square\&logo=docker\&logoColor=A9C8E8)" />   \<img src="[https://img.shields.io/badge/Linux-17151F?style=flat-square&logo=linux&logoColor=C9B4D8](https://img.shields.io/badge/Linux-17151F?style=flat-square\&logo=linux\&logoColor=C9B4D8)" />   \<img src="[https://img.shields.io/badge/SQL_Server-17151F?style=flat-square&logo=microsoftsqlserver&logoColor=D7A6BD](https://img.shields.io/badge/SQL_Server-17151F?style=flat-square\&logo=microsoftsqlserver\&logoColor=D7A6BD)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/React-17151F?style=flat-square&logo=react&logoColor=B9A0D8" />
+  <img src="https://img.shields.io/badge/JavaScript-17151F?style=flat-square&logo=javascript&logoColor=E8C98A" />
+  <img src="https://img.shields.io/badge/Python-17151F?style=flat-square&logo=python&logoColor=F0C987" />
+  <img src="https://img.shields.io/badge/Docker-17151F?style=flat-square&logo=docker&logoColor=A9C8E8" />
+  <img src="https://img.shields.io/badge/Linux-17151F?style=flat-square&logo=linux&logoColor=C9B4D8" />
+  <img src="https://img.shields.io/badge/SQL_Server-17151F?style=flat-square&logo=microsoftsqlserver&logoColor=D7A6BD" />
+</p>
 
 ## Tools & Technologies
 
-\<p>   \<img src="[https://img.shields.io/badge/HTML5-17151F?style=flat-square&logo=html5&logoColor=D99A83](https://img.shields.io/badge/HTML5-17151F?style=flat-square\&logo=html5\&logoColor=D99A83)" />   \<img src="[https://img.shields.io/badge/CSS3-17151F?style=flat-square&logo=css3&logoColor=A9B8DC](https://img.shields.io/badge/CSS3-17151F?style=flat-square\&logo=css3\&logoColor=A9B8DC)" />   \<img src="[https://img.shields.io/badge/JavaScript-17151F?style=flat-square&logo=javascript&logoColor=E8C98A](https://img.shields.io/badge/JavaScript-17151F?style=flat-square\&logo=javascript\&logoColor=E8C98A)" />   \<img src="[https://img.shields.io/badge/React-17151F?style=flat-square&logo=react&logoColor=B9A0D8](https://img.shields.io/badge/React-17151F?style=flat-square\&logo=react\&logoColor=B9A0D8)" />   \<img src="[https://img.shields.io/badge/Vite-17151F?style=flat-square&logo=vite&logoColor=B9A0D8](https://img.shields.io/badge/Vite-17151F?style=flat-square\&logo=vite\&logoColor=B9A0D8)" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-17151F?style=flat-square&logo=tailwindcss&logoColor=A9C8E8](https://img.shields.io/badge/Tailwind_CSS-17151F?style=flat-square\&logo=tailwindcss\&logoColor=A9C8E8)" />   \<img src="[https://img.shields.io/badge/Git-17151F?style=flat-square&logo=git&logoColor=D99A83](https://img.shields.io/badge/Git-17151F?style=flat-square\&logo=git\&logoColor=D99A83)" />   \<img src="[https://img.shields.io/badge/GitHub-17151F?style=flat-square&logo=github&logoColor=E7E3EB](https://img.shields.io/badge/GitHub-17151F?style=flat-square\&logo=github\&logoColor=E7E3EB)" />   \<img src="[https://img.shields.io/badge/Docker-17151F?style=flat-square&logo=docker&logoColor=A9C8E8](https://img.shields.io/badge/Docker-17151F?style=flat-square\&logo=docker\&logoColor=A9C8E8)" />   \<img src="[https://img.shields.io/badge/Linux-17151F?style=flat-square&logo=linux&logoColor=C9B4D8](https://img.shields.io/badge/Linux-17151F?style=flat-square\&logo=linux\&logoColor=C9B4D8)" />   \<img src="[https://img.shields.io/badge/C%23-17151F?style=flat-square&logo=csharp&logoColor=B9A0D8](https://img.shields.io/badge/C%23-17151F?style=flat-square\&logo=csharp\&logoColor=B9A0D8)" />   \<img src="[https://img.shields.io/badge/SQL_Server-17151F?style=flat-square&logo=microsoftsqlserver&logoColor=D7A6BD](https://img.shields.io/badge/SQL_Server-17151F?style=flat-square\&logo=microsoftsqlserver\&logoColor=D7A6BD)" /> \</p>
-
+<p>
+  <img src="https://img.shields.io/badge/HTML5-17151F?style=flat-square&logo=html5&logoColor=D99A83" />
+  <img src="https://img.shields.io/badge/CSS3-17151F?style=flat-square&logo=css3&logoColor=A9B8DC" />
+  <img src="https://img.shields.io/badge/JavaScript-17151F?style=flat-square&logo=javascript&logoColor=E8C98A" />
+  <img src="https://img.shields.io/badge/Python-17151F?style=flat-square&logo=python&logoColor=F0C987" />
+  <img src="https://img.shields.io/badge/React-17151F?style=flat-square&logo=react&logoColor=B9A0D8" />
+  <img src="https://img.shields.io/badge/Vite-17151F?style=flat-square&logo=vite&logoColor=B9A0D8" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-17151F?style=flat-square&logo=tailwindcss&logoColor=A9C8E8" />
+  <img src="https://img.shields.io/badge/Git-17151F?style=flat-square&logo=git&logoColor=D99A83" />
+  <img src="https://img.shields.io/badge/GitHub-17151F?style=flat-square&logo=github&logoColor=E7E3EB" />
+  <img src="https://img.shields.io/badge/Docker-17151F?style=flat-square&logo=docker&logoColor=A9C8E8" />
+  <img src="https://img.shields.io/badge/Linux-17151F?style=flat-square&logo=linux&logoColor=C9B4D8" />
+  <img src="https://img.shields.io/badge/C%23-17151F?style=flat-square&logo=csharp&logoColor=B9A0D8" />
+  <img src="https://img.shields.io/badge/SQL_Server-17151F?style=flat-square&logo=microsoftsqlserver&logoColor=D7A6BD" />
+</p>
 ---
 
 ## Learning Roadmap
