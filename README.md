@@ -1,81 +1,74 @@
-<!-- SOFT MIDNIGHT — CALISTA'S GITHUB PROFILE -->
+&#x20;\<div align="center">
 
-<p align="center">
-  <img src="./assets/soft-midnight-banner.gif" width="100%" alt="Soft Midnight geometric banner" />
-</p>
+# CALISTA
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1000&color=B9A0D8&center=true&vCenter=true&width=435&lines=%3E+learning+React...;%3E+exploring+Linux...;%3E+building+something+new..." alt="Typing terminal" />
-</p>
+**Aspiring Web Developer · Tech Enthusiast**
 
-<p align="center">
-  <em>Learning with curiosity. Building with purpose.</em>
-</p>
+*Learning with curiosity. Building with purpose.*
+
+
+
+\</div>
 
 ---
-## About Me
 
-Hi, I'm **Calista** — an aspiring web developer and technology enthusiast.
+### ABOUT ME
 
-I'm interested in exploring how technology works, creating useful applications, and continuously improving my skills through hands-on projects.
+Hi, I'm Calista.
+
+I'm a learner passionate about web development and technology. I enjoy exploring new tools, building projects, and understanding how things work behind the scenes.
 
 - Currently exploring web development
 - Learning React, JavaScript, and modern web technologies
 - Exploring Linux, Docker, and server administration
-- Always curious to discover and learn something new
+- Always curious to learn something new
 
 ---
 
-## Currently Learning
+### CURRENTLY EXPLORING
 
-<p>
-  <img src="https://img.shields.io/badge/React-17151F?style=flat-square&logo=react&logoColor=B9A0D8" />
-  <img src="https://img.shields.io/badge/JavaScript-17151F?style=flat-square&logo=javascript&logoColor=E8C98A" />
-  <img src="https://img.shields.io/badge/Python-17151F?style=flat-square&logo=python&logoColor=F0C987" />
-  <img src="https://img.shields.io/badge/Docker-17151F?style=flat-square&logo=docker&logoColor=A9C8E8" />
-  <img src="https://img.shields.io/badge/Linux-17151F?style=flat-square&logo=linux&logoColor=C9B4D8" />
-  <img src="https://img.shields.io/badge/SQL_Server-17151F?style=flat-square&logo=microsoftsqlserver&logoColor=D7A6BD" />
-</p>
-
-## Tools & Technologies
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-17151F?style=flat-square&logo=html5&logoColor=D99A83" />
-  <img src="https://img.shields.io/badge/CSS3-17151F?style=flat-square&logo=css3&logoColor=A9B8DC" />
-  <img src="https://img.shields.io/badge/JavaScript-17151F?style=flat-square&logo=javascript&logoColor=E8C98A" />
-  <img src="https://img.shields.io/badge/Python-17151F?style=flat-square&logo=python&logoColor=F0C987" />
-  <img src="https://img.shields.io/badge/React-17151F?style=flat-square&logo=react&logoColor=B9A0D8" />
-  <img src="https://img.shields.io/badge/Vite-17151F?style=flat-square&logo=vite&logoColor=B9A0D8" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-17151F?style=flat-square&logo=tailwindcss&logoColor=A9C8E8" />
-  <img src="https://img.shields.io/badge/Git-17151F?style=flat-square&logo=git&logoColor=D99A83" />
-  <img src="https://img.shields.io/badge/GitHub-17151F?style=flat-square&logo=github&logoColor=E7E3EB" />
-  <img src="https://img.shields.io/badge/Docker-17151F?style=flat-square&logo=docker&logoColor=A9C8E8" />
-  <img src="https://img.shields.io/badge/Linux-17151F?style=flat-square&logo=linux&logoColor=C9B4D8" />
-  <img src="https://img.shields.io/badge/C%23-17151F?style=flat-square&logo=csharp&logoColor=B9A0D8" />
-  <img src="https://img.shields.io/badge/SQL_Server-17151F?style=flat-square&logo=microsoftsqlserver&logoColor=D7A6BD" />
-</p>
----
-
-## Learning Roadmap
-
-A small roadmap of what I'm exploring and where I want to grow.
-
-| Stage | Focus                   | Direction                                                       |
-| :---: | ----------------------- | --------------------------------------------------------------- |
-|   01  | Web Development         | Strengthen HTML, CSS, JavaScript, and React fundamentals        |
-|   02  | Application Development | Build projects, understand databases, and improve Git workflows |
-|   03  | Infrastructure          | Explore Linux, Docker, deployment, and server administration    |
-
----
-
-## GitHub Overview
-
-\<p align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=clyszakyz&show_icons=true&hide_border=true&bg_color=101018&title_color=B9A0D8&icon_color=D7A6BD&text_color=E7E3EB&ring_color=B9A0D8](https://github-readme-stats.vercel.app/api?username=clyszakyz\&show_icons=true\&hide_border=true\&bg_color=101018\&title_color=B9A0D8\&icon_color=D7A6BD\&text_color=E7E3EB\&ring_color=B9A0D8)" alt="GitHub statistics" />   \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=clyszakyz&layout=compact&hide_border=true&bg_color=101018&title_color=B9A0D8&text_color=E7E3EB](https://github-readme-stats.vercel.app/api/top-langs/?username=clyszakyz\&layout=compact\&hide_border=true\&bg_color=101018\&title_color=B9A0D8\&text_color=E7E3EB)" alt="Most used languages" /> \</p>
-
----
-
-\<p align="center">
-&#x20; \<em>Small steps, meaningful progress.\</em>
-&#x20; \<br/>
-&#x20; \<sub>Thanks for stopping by ♡\</sub>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/React-211B2B?style=flat-square&logo=react&logoColor=C5B1D3](https://img.shields.io/badge/React-211B2B?style=flat-square\&logo=react\&logoColor=C5B1D3)" />
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-211B2B?style=flat-square&logo=javascript&logoColor-C491AA](https://img.shields.io/badge/JavaScript-211B2B?style=flat-square\&logo=javascript\&logoColor-C491AA)" />
+&#x20; \<img src="[https://img.shields.io/badge/Docker-211B2B?style=flat-square&logo=docker&logoColor=AA9EC4](https://img.shields.io/badge/Docker-211B2B?style=flat-square\&logo=docker\&logoColor=AA9EC4)" />
+&#x20; \<img src="[https://img.shields.io/badge/Linux-211B2B?style=flat-square&logo=linux&logoColor=EBE7EF](https://img.shields.io/badge/Linux-211B2B?style=flat-square\&logo=linux\&logoColor=EBE7EF)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL_Server-211B2B?style=flat-square&logo=microsoftsqlserver&logoColor=C491AA](https://img.shields.io/badge/SQL_Server-211B2B?style=flat-square\&logo=microsoftsqlserver\&logoColor=C491AA)" />
 \</p>
+
+### TOOLS & TECHNOLOGIES
+
+\<p>   \<img src="[https://img.shields.io/badge/HTML5-0F0F17?style=flat-square&logo=html5&logoColor=C491AA](https://img.shields.io/badge/HTML5-0F0F17?style=flat-square\&logo=html5\&logoColor=C491AA)" />   \<img src="[https://img.shields.io/badge/CSS3-0F0F17?style=flat-square&logo=css3&logoColor=AA9EC4](https://img.shields.io/badge/CSS3-0F0F17?style=flat-square\&logo=css3\&logoColor=AA9EC4)" />   \<img src="[https://img.shields.io/badge/JavaScript-0F0F17?style=flat-square&logo=javascript&logoColor=C5B1D3](https://img.shields.io/badge/JavaScript-0F0F17?style=flat-square\&logo=javascript\&logoColor=C5B1D3)" />   \<img src="[https://img.shields.io/badge/React-0F0F17?style=flat-square&logo=react&logoColor=C5B1D3](https://img.shields.io/badge/React-0F0F17?style=flat-square\&logo=react\&logoColor=C5B1D3)" />   \<img src="[https://img.shields.io/badge/Vite-0F0F17?style=flat-square&logo=vite&logoColor=AA9EC4](https://img.shields.io/badge/Vite-0F0F17?style=flat-square\&logo=vite\&logoColor=AA9EC4)" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-0F0F17?style=flat-square&logo=tailwindcss&logoColor=C5B1D3](https://img.shields.io/badge/Tailwind_CSS-0F0F17?style=flat-square\&logo=tailwindcss\&logoColor=C5B1D3)" />   \<img src="[https://img.shields.io/badge/Git-0F0F17?style=flat-square&logo=git&logoColor=C491AA](https://img.shields.io/badge/Git-0F0F17?style=flat-square\&logo=git\&logoColor=C491AA)" />   \<img src="[https://img.shields.io/badge/GitHub-0F0F17?style=flat-square&logo=github&logoColor=EBE7EF](https://img.shields.io/badge/GitHub-0F0F17?style=flat-square\&logo=github\&logoColor=EBE7EF)" />   \<img src="[https://img.shields.io/badge/Docker-0F0F17?style=flat-square&logo=docker&logoColor=AA9EC4](https://img.shields.io/badge/Docker-0F0F17?style=flat-square\&logo=docker\&logoColor=AA9EC4)" />   \<img src="[https://img.shields.io/badge/Linux-0F0F17?style=flat-square&logo=linux&logoColor=EBE7EF](https://img.shields.io/badge/Linux-0F0F17?style=flat-square\&logo=linux\&logoColor=EBE7EF)" />   \<img src="[https://img.shields.io/badge/C%23-0F0F17?style=flat-square&logo=csharp&logoColor=C5B1D3](https://img.shields.io/badge/C%23-0F0F17?style=flat-square\&logo=csharp\&logoColor=C5B1D3)" />   \<img src="[https://img.shields.io/badge/SQL_Server-0F0F17?style=flat-square&logo=microsoftsqlserver&logoColor=C491AA](https://img.shields.io/badge/SQL_Server-0F0F17?style=flat-square\&logo=microsoftsqlserver\&logoColor=C491AA)" /> \</p>
+
+---
+
+### LEARNING ROADMAP
+
+*A continuous journey of learning and building.*
+
+|  01 — FOUNDATIONS  |   02 — DEVELOPMENT   | 03 — INFRASTRUCTURE |
+| :----------------: | :------------------: | :-----------------: |
+|     HTML & CSS     |  React & JavaScript  |        Linux        |
+|  Web fundamentals  | Application projects |        Docker       |
+| Programming basics |    Database & Git    |      Deployment     |
+
+---
+
+### GITHUB OVERVIEW
+
+\<div align="center">
+
+\<img height="155" src="[https://github-readme-stats.vercel.app/api?username=clyszakyz&show_icons=true&hide_border=true&bg_color=0F0F17&title_color=C5B1D3&icon_color=C491AA&text_color=EBE7EF](https://github-readme-stats.vercel.app/api?username=clyszakyz\&show_icons=true\&hide_border=true\&bg_color=0F0F17\&title_color=C5B1D3\&icon_color=C491AA\&text_color=EBE7EF)" />
+
+\<img height="155" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=clyszakyz&layout=compact&hide_border=true&bg_color=0F0F17&title_color=C5B1D3&text_color=EBE7EF](https://github-readme-stats.vercel.app/api/top-langs/?username=clyszakyz\&layout=compact\&hide_border=true\&bg_color=0F0F17\&title_color=C5B1D3\&text_color=EBE7EF)" />
+
+\</div>
+
+---
+
+\<div align="center">
+
+*Small steps, meaningful progress.*
+
+\<sub>Thanks for visiting my profile.\</sub>
+
+\</div>
